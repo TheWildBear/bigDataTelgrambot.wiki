@@ -7,12 +7,12 @@ P.S. All data is anonymized
 P.P.S If you decide to use <code>/updateuserinfo</code> to show that you are one of the top persons in <code>/top</code> this data will be stored in the database which will deanonymize you!
 
 ## Commands
-### Basic Commands
+### [Basic Commands](https://github.com/TheWildBear/bigDataTelgrambot/wiki/Basic-Commands)
 <code>/start</code>
 <code>/help</code>
 <code>/licence</code>
 <code>/ping</code>
-### User Config Commands
+### [User Config Commands](https://github.com/TheWildBear/bigDataTelgrambot/wiki/User-Config-Commands)
 <code>/optin</code>
 <code>/optout</code>
 <code>/checklogging</code>
@@ -20,7 +20,7 @@ P.P.S If you decide to use <code>/updateuserinfo</code> to show that you are one
 <code>/updateuserinfo</code>
 <code>/deleteuserinfo</code>
 <code>/userinfo</code>
-### Message Queries
+### [Message Queries](https://github.com/TheWildBear/bigDataTelgrambot/wiki/Message-Queries)
 <code>/total_amount</code>
 <code>/total_ownamount</code>
 <code>/ownamount</code>
