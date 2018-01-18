@@ -12,3 +12,5 @@ Install the Mysql-Server via:
 5. Install the dependencies via <code>npm install</code>.
 
 6. You can than start the bot via <code>node bigdatabot.js</code>.
+
+7. If you want to enable debugging set <code>logging = 1</code>.
