@@ -5,4 +5,4 @@
 ### [Message Queries](https://github.com/TheWildBear/bigDataTelgrambot/wiki/Message-Queries)
 ## Devstuff
 ### [DB Structure](https://github.com/TheWildBear/bigDataTelgrambot/wiki/DB-Structure)
-### [SQL Commands](https://github.com/TheWildBear/bigDataTelgrambot/wiki/Specical-SQL-Commands)
+### [Specical SQL Commands](https://github.com/TheWildBear/bigDataTelgrambot/wiki/Specical-SQL-Commands)
