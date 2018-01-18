@@ -1,4 +1,6 @@
 # [Home](https://github.com/TheWildBear/bigDataTelgrambot/wiki)
+## Botsetup
+### [Botsetup](https://github.com/TheWildBear/bigDataTelgrambot/wiki/Bot-setup)
 ## Userstuff
 ### [Basic Commands](https://github.com/TheWildBear/bigDataTelgrambot/wiki/Basic-Commands)
 ### [User Config Commands](https://github.com/TheWildBear/bigDataTelgrambot/wiki/User-Config-Commands)
