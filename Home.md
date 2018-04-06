@@ -14,7 +14,7 @@ P.P.S If you decide to use <code>/updateuserinfo</code> to show that you are one
 <code>/help</code>
 <code>/licence</code>
 <code>/ping</code>
-### [User Config Commands](https://github.com/TheWildBear/bigDataTelgrambot/wiki/User-Config-Commands)
+### [User Config Commands](https://github.com/TheWildBear/bigDataTelgrambot/wiki/User-Config)
 <code>/optin</code>
 <code>/optout</code>
 <code>/checklogging</code>
