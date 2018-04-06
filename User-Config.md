@@ -1,3 +1,12 @@
+# User Config
+| Mode  | Saved Data |
+| ------------- | ------------- |
+| 0  | text of msgs  |
+| 1  | msgid, userid, groupid, text, chattype, and text of msgs  |
+| 2  | msgid, userid, username, groupid, text, chattype, and text of msgs  |
+
+The respective modes can be enabled by running <code>/optin$</code> and the respective number at the end in a chat where the bot is located at.
+
 # User Config Commands
 
 * <code>/optin</code> enables the logging of messages for you.
