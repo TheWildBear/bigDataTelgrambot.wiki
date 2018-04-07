@@ -1,6 +1,6 @@
-# Welcome to the bigDataTelgrambot wiki!
+# Welcome to the Telegram Big Databot wiki!
 
-Here you can find all the usefull stuff you might search!
+Here you can find all the useful stuff you might search!
 
 This bot can collect data from Messages out of Telegram Groups. These will be used in the future of development in this bot. The data will be used for analysis and learning of big data technics and also providing these to everybody. It's opt in and does not collect any data if you are opted out. I would appreciate if you would donate me you're data!
 
